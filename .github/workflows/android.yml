@@ -1,6 +1,7 @@
 name: Android
 
 on:
+  workflow_dispatch:
   push:
     branches-ignore:
       - 'l10n_**'
@@ -114,6 +115,4 @@ jobs:
           SENTRY_ORG: flycast
           SENTRY_PROJECT: minidump
         if: ${{ env.SENTRY_AUTH_TOKEN != '' && github.event_name == 'push' }}
-
-  on:
-  workflow_dispatch:
+        
