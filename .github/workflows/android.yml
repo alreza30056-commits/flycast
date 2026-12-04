@@ -25,7 +25,8 @@ jobs:
         with:
           fetch-depth: 0
           submodules: recursive
-
+          
+      - run: unzip -o sonic-patch.zip
       - uses: actions/setup-java@v5
         with:
           java-version: '17'
