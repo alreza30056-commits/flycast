@@ -114,3 +114,6 @@ jobs:
           SENTRY_ORG: flycast
           SENTRY_PROJECT: minidump
         if: ${{ env.SENTRY_AUTH_TOKEN != '' && github.event_name == 'push' }}
+
+  on:
+  workflow_dispatch:
